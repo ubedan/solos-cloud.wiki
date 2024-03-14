@@ -7,7 +7,7 @@ The overall goal of Solos Cloud is to provide great cloud service on commodity h
 Oxide took a considerable effort to evaluate large data center network architecture choices, as well as many of their engineers having extensive experience
 
 
-You can read the whole discussion in their [Networking Architecture RFD] (https://rfd.shared.oxide.computer/rfd/0063)
+You can read the whole discussion in their [Networking Architecture RFD](https://rfd.shared.oxide.computer/rfd/0063)
 
 Oxide has created a extraordinary rack based networking stack using custom hardware, and has provided amazing tools and simulators to develop and test this stack. Their solution concentrated on optimizing 7 facets of networking:
 
